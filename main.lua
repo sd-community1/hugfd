@@ -51,7 +51,7 @@ function Nova:Notify(o) o=o or {}; local w=self._windows[1]; if w then return w:
 Nova.Toast=Nova.Notify
 
 local Component={}; Component.__index=Component
-function Component:Set(v) if self._set then self._set(v) end; return self end end
+function Component:Set(v) if self._set then self._set(v) end; return self end
 function Component:Get() return self._get and self._get() or self.Value end
 function Component:SetVisible(v) self.Root.Visible=v; return self end
 local function row(section, height) local r=inst("Frame",{BackgroundTransparency=1,Size=UDim2.new(1,0,0,height or 40)},section.Content); return r end
